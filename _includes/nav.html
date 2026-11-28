@@ -1,0 +1,12 @@
+<h1>Chako<br>Takahashi</h1>
+      <nav>
+        <ul>
+          <li><a href="./index.html"{% if page.url == '/' or page.url == '/index.html' %} aria-current="page"{% endif %}><img class="icon" src="./img/bassclef.png" alt="">ホーム</a></li>
+          <li><a href="./profile.html"{% if page.url == '/profile.html' %} aria-current="page"{% endif %}><img class="icon" src="./img/bassclef.png" alt="">プロフィール</a></li>
+          <li><a href="./research.html"{% if page.url == '/research.html' %} aria-current="page"{% endif %}><img class="icon" src="./img/bassclef.png" alt="">研究</a></li>
+          <li><a href="./others.html"{% if page.url == '/others.html' %} aria-current="page"{% endif %}><img class="icon" src="./img/bassclef.png" alt="">その他</a></li>
+        </ul>
+      </nav>
+      <div class="copyright">
+        &copy; Chako Takahashi 2026
+      </div>
