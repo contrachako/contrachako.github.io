@@ -222,3 +222,68 @@ div#frame {
 .date-content-list dt {
   text-align: right;
 }
+@media (max-width: 699px) {
+  div#frame {
+    flex-direction: column;
+    margin: 8px;
+    min-height: calc(100vh - 16px);
+  }
+
+  .menu {
+    display: contents;
+  }
+
+  .menu h1 {
+    padding: 0.75em 1em;
+    margin-bottom: 7px;
+  }
+
+  .menu ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em;
+    margin: 0 0 7px;
+  }
+
+  .menu li {
+    margin-bottom: 0;
+  }
+
+  .menu .copyright {
+    order: 1;
+    margin-top: 0;
+    padding: 0.5em 0 0;
+  }
+
+  .main {
+    width: auto;
+    flex-grow: 1;
+    margin-left: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .date-content-list,
+  .date-content-list.wide-date,
+  .date-content-list.narrow-date {
+    grid-template-columns: 1fr;
+  }
+
+  .date-content-list dt {
+    text-align: left;
+  }
+
+  .date-content-list dd {
+    margin-bottom: 0.5em;
+  }
+
+  .photo-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .photo-img {
+    max-width: 100%;
+    margin-right: 0;
+    margin-bottom: 0.5em;
+  }
+}
