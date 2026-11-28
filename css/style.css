@@ -177,6 +177,19 @@ div#frame {
   margin-left: 0em;
 }
 
+.main summary {
+  display: block;
+  cursor: pointer;
+}
+
+.main summary::-webkit-details-marker {
+  display: none;
+}
+
+.main details[open] > summary {
+  margin-bottom: 1.5em;
+}
+
 .photo-row {
   display: flex;
   align-items: center;
