@@ -287,3 +287,7 @@ div#frame {
     margin-bottom: 0.5em;
   }
 }
+
+.link-groups li:nth-child(even) {
+  margin-bottom: 1em;
+}
