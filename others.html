@@ -31,11 +31,8 @@
       <div class="main-box">
         <h2>その他</h2>
 
-        <div onclick="obj=document.getElementById('photo-archive').style; obj.display=(obj.display=='none')?'block':'none';">
-          <a style="cursor:pointer;"><h3>トップページの写真</h3></a>
-        </div>
-
-        <div id="photo-archive" style="display: none; margin: 0 auto;">
+        <details id="photo-archive">
+          <summary><h3>トップページの写真</h3></summary>
 
           <div class="photo-row">
             <img src="./img/shimarisu_otaru.jpg" alt="shimarisu_otaru" class="photo-img">
@@ -133,13 +130,10 @@
             </div>
           </div>
 
-        </div>
+        </details>
 
-        <div onclick="obj=document.getElementById('music').style; obj.display=(obj.display=='none')?'block':'none';">
-          <a style="cursor:pointer;"><h3>その他の活動</h3></a>
-        </div>
-
-        <div id="music" style="display: none;">
+        <details id="music">
+          <summary><h3>その他の活動</h3></summary>
 
           <div class="concert">
             <h4>今後の演奏会出演予定</h4>
@@ -172,7 +166,7 @@
               </li>
             </ul>
           </div>
-        </div>
+        </details>
 
       </div>
     </main>
