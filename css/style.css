@@ -3,7 +3,7 @@ body {
   margin: 0;
   color: #222222;
   background-color: #f0f0f0;
-  font-family: "Times", "游明朝", YuMincho, "Hiragino Mincho ProN", Meiryo, serif;
+  font-family: "Times", "游明朝", YuMincho, "Hiragino Mincho ProN", Meiryo, "Noto Serif JP", serif;
 }
 
 h1, h2, h3 {
@@ -101,11 +101,6 @@ div#frame {
   text-decoration: none;
 }
 
-.main h1 {
-  font-size: 1.2em;
-  text-decoration: none;
-}
-
 .main h2 {
   font-size: 1.2em;
   text-decoration: none;
@@ -127,8 +122,6 @@ div#frame {
 .index-box {
   display: flex;
   flex-direction: column;
-  /* align-items: left; */
-  /* justify-content: center; */
   max-width: 450px;
   margin: 0 auto;
   gap: 1.5em;
@@ -167,12 +160,12 @@ div#frame {
   margin-right: 0.5em;
 }
 
-/* 不要？ */
 .margin li {
   margin-bottom: 0.7em;
 }
 
-.h3-contents ul, ol {
+.h3-contents ul,
+.h3-contents ol {
   padding-left: 2em;
   margin-left: 0em;
 }
@@ -216,17 +209,12 @@ div#frame {
   align-items: start;
 }
 
-.date-content-list.wide-date {
-  grid-template-columns: 8em 1fr;
-}
-
 .date-content-list.narrow-date {
   grid-template-columns: 5em 1fr;
 }
 
 .date-content-list dt,
 .date-content-list dd {
-  display: inline-block;
   margin: 0;
   padding: 0;
   line-height: 1.5em;
@@ -276,7 +264,6 @@ div#frame {
   }
 
   .date-content-list,
-  .date-content-list.wide-date,
   .date-content-list.narrow-date {
     grid-template-columns: 1fr;
   }
