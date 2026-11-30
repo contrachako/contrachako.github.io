@@ -34,7 +34,7 @@ div#frame {
   width: 100%;
   text-align: center;
   font-size: 0.9em;
-  color: #808080;
+  color: #4a4a4a;
   margin-top: auto;
   padding-bottom: 0.5em;
   box-sizing: border-box;
@@ -62,7 +62,7 @@ div#frame {
 }
 
 .menu a:hover {
-  color: #808080;
+  color: #595959;
   background: #ffffff;
 }
 
@@ -97,8 +97,8 @@ div#frame {
 }
 
 .main a:hover {
-  color: #726DA0;
-  text-decoration: none;
+  color: #2a2360;
+  text-decoration: underline;
 }
 
 .main h2 {
@@ -171,12 +171,39 @@ div#frame {
 }
 
 .main summary {
-  display: block;
+  display: flex;
+  align-items: baseline;
+  gap: 0.4em;
   cursor: pointer;
+  color: #362f78;
+}
+
+.main summary:hover {
+  color: #2a2360;
+  text-decoration: underline;
+}
+
+.main summary:focus-visible {
+  outline: 2px solid #362f78;
+  outline-offset: 2px;
 }
 
 .main summary::-webkit-details-marker {
   display: none;
+}
+
+.main summary::before {
+  content: "\25B8";
+  flex: none;
+}
+
+.main details[open] > summary::before {
+  content: "\25BE";
+}
+
+.main summary > h3 {
+  flex: 1;
+  min-width: 0;
 }
 
 .main details[open] > summary {
